@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Utama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HALAMAN UTAMA (PORTAL) -->
+    <div id="page-home" class="container">
+        <h1>Selamat Datang</h1>
+        <p>Pilih kategori yang kamu inginkan</p>
+        <div class="main-grid">
+            <button class="glass-btn large" onclick="navigasi('page-resep')">🍽️ Resep Makanan</button>
+            <button class="glass-btn large" onclick="navigasi('page-game')">🎮 Main Game</button>
+        </div>
+    </div>
+
+    <!-- 2. HALAMAN DAFTAR RESEP -->
+    <div id="page-resep" class="container hidden">
+        <h1>Resep Nusantara</h1>
+        <div class="game-grid">
+            <button class="glass-btn" onclick="navigasi('detail-rendang')">Rendang Sapi</button>
+            <button class="glass-btn" onclick="navigasi('detail-nasgor')">Nasi Goreng</button>
+            <button class="glass-btn" onclick="navigasi('detail-sate')">Sate Ayam</button>
+            <button class="glass-btn" onclick="navigasi('detail-gado')">Gado-Gado</button>
+        </div>
+        <button class="glass-btn back-btn" onclick="navigasi('page-home')">🔙 Kembali</button>
+    </div>
+
+    <!-- 3. HALAMAN DAFTAR GAME -->
+    <div id="page-game" class="container hidden">
+        <h1>Arcade Game</h1>
+        <div class="game-grid">
+            <button class="glass-btn" onclick="playGame('catur')">Catur</button>
+            <button class="glass-btn" onclick="playGame('logic')">Logic Game</button>
+            <button class="glass-btn" onclick="playGame('mole')">Whack-a-Mole</button>
+            <button class="glass-btn" onclick="playGame('snake')">Snake Game</button>
+            <button class="glass-btn" onclick="playGame('memory')">Memory Match</button>
+        </div>
+        <button class="glass-btn back-btn" onclick="navigasi('page-home')">🔙 Kembali</button>
+    </div>
+
+    <!-- 4. DETAIL RESEP (DITULIS DI HTML) -->
+    <div id="detail-rendang" class="container hidden detail-box">
+        <h2>Resep Rendang</h2>
+        <p><strong>Bahan:</strong> Daging sapi, santan kental, lengkuas, serai, dan bumbu halus rendang.</p>
+        <p><strong>Cara:</strong> Rebus daging dengan bumbu dan santan hingga air menyusut dan mengeluarkan minyak.</p>
+        <button class="glass-btn back-btn" onclick="navigasi('page-resep')">🔙 Kembali ke Daftar</button>
+    </div>
+
+    <div id="detail-nasgor" class="container hidden detail-box">
+        <h2>Resep Nasi Goreng</h2>
+        <p><strong>Bahan:</strong> Nasi putih, kecap manis, telur, bawang merah, bawang putih.</p>
+        <p><strong>Cara:</strong> Tumis bumbu, masukkan telur, masukkan nasi dan kecap, aduk hingga rata.</p>
+        <button class="glass-btn back-btn" onclick="navigasi('page-resep')">🔙 Kembali ke Daftar</button>
+    </div>
+
+    <!-- 5. AREA GAME -->
+    <div id="page-play-area" class="container hidden">
+        <div id="game-canvas-container"></div>
+        <button class="glass-btn back-btn" onclick="navigasi('page-game')">🔙 Berhenti Main</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
